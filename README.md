@@ -1,7 +1,7 @@
 
   # Neighborhood Social App
 
-  This is a code bundle for Neighborhood Social App. The original project is available at https://www.figma.com/design/r54UQ48uozbClu57nhSFrY/Neighborhood-Social-App.
+
 
   ## Running the code
 
