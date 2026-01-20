@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Login | Bookify</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    body {
+      background: radial-gradient(circle at top, #1a1a1a, #000);
+    }
+  </style>
+</head>
+
+<body class="flex items-center justify-center min-h-screen text-white">
+
+  <div class="bg-[#111] p-8 rounded-xl shadow-xl w-80">
+
+    <!-- Logo -->
+    <div class="flex justify-center mb-4">
+      <div class="bg-red-600 w-10 h-10 rounded flex items-center justify-center text-xl font-bold">
+        B
+      </div>
+    </div>
+
+    <h2 class="text-xl font-semibold text-center">Welcome to Bookify</h2>
+    <p class="text-gray-400 text-sm text-center mt-2">
+      Enter your details to continue
+    </p>
+
+    <!-- Name -->
+    <input
+      id="name"
+      type="text"
+      placeholder="Full Name"
+      class="mt-6 w-full p-3 rounded bg-black border border-gray-700 focus:outline-none focus:border-red-500"
+    />
+
+    <!-- Phone -->
+    <input
+      id="phone"
+      type="tel"
+      placeholder="Phone Number"
+      class="mt-4 w-full p-3 rounded bg-black border border-gray-700 focus:outline-none focus:border-red-500"
+    />
+
+    <!-- Email -->
+    <input
+      id="email"
+      type="email"
+      placeholder="Email (optional)"
+      class="mt-4 w-full p-3 rounded bg-black border border-gray-700 focus:outline-none focus:border-red-500"
+    />
+
+    <!-- Button -->
+    <button
+      onclick="login()"
+      class="mt-6 w-full bg-red-600 hover:bg-red-700 py-3 rounded font-semibold"
+    >
+      Continue
+    </button>
+
+    <p class="text-xs text-gray-500 text-center mt-4">
+      By continuing, you agree to our Terms & Privacy Policy
+    </p>
+
+  </div>
+
+  <script>
+    function login() {
+      const name = document.getElementById("name").value.trim();
+      const phone = document.getElementById("phone").value.trim();
+      const email = document.getElementById("email").value.trim();
+
+      if (name === "") {
+        alert("Please enter your name");
+        return;
+      }
+
+      if (phone.length < 10) {
+        alert("Please enter a valid phone number");
+        return;
+      }
+
+      const user = {
+        name: name,
+        phone: phone,
+        email: email
+      };
+
+      // Save user data
+      localStorage.setItem("bookifyUser", JSON.stringify(user));
+
+      // Redirect to main website (React app)
+      window.location.href = "http://localhost:5173";
+    }
+  </script>
+
+</body>
+</html>

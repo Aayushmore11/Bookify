@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Bookify | Home</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Custom styles ONLY for home.html -->
+  <style>
+    body {
+      overflow-y: auto;
+    }
+
+    .home-section {
+      padding: 80px 10%;
+      text-align: center;
+      color: white;
+    }
+
+    .home-section h2 {
+      font-size: 32px;
+      margin-bottom: 40px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: #111;
+      border: 1px solid #222;
+      padding: 30px;
+      border-radius: 12px;
+      font-size: 18px;
+      transition: 0.3s ease;
+    }
+
+    .card span {
+      display: block;
+      margin-top: 10px;
+      font-size: 14px;
+      opacity: 0.8;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      border-color: #e50914;
+    }
+
+    .home-btn {
+      display: inline-block;
+      margin-top: 25px;
+      background: #e50914;
+      padding: 14px 36px;
+      color: white;
+      font-size: 18px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .home-btn:hover {
+      background: #b20710;
+    }
+  </style>
+</head>
+
+<body class="text-white bg-black">
+
+  <!-- HERO SECTION -->
+  <section class="text-center py-32">
+    <h1 class="text-5xl font-bold">
+      Your Entertainment.
+      <span class="text-red-600">One Platform.</span>
+    </h1>
+
+    <p class="text-gray-400 mt-4">
+      Book tickets for movies, live events, concerts and sports — all in one place.
+    </p>
+
+    <div class="mt-8">
+      <a href="login.html"
+         class="bg-red-600 hover:bg-red-700 px-6 py-3 rounded text-lg font-semibold inline-block">
+        Get Started
+      </a>
+    </div>
+  </section>
+
+  <!-- CATEGORIES -->
+  <section class="home-section">
+    <h2>Explore Categories</h2>
+    <div class="cards">
+      <div class="card">🎬 Movies<br><span>Latest blockbusters</span></div>
+      <div class="card">🎤 Concerts<br><span>Live performances</span></div>
+      <div class="card">🏏 Sports<br><span>Matches & leagues</span></div>
+      <div class="card">🎭 Events<br><span>Comedy & theatre</span></div>
+    </div>
+  </section>
+
+  <!-- TRENDING -->
+  <section class="home-section">
+    <h2>Trending Now</h2>
+    <div class="cards">
+      <div class="card">Avengers Re-Release<br><span>IMAX • Limited Shows</span></div>
+      <div class="card">Arijit Singh Live<br><span>Mumbai Concert</span></div>
+      <div class="card">IND vs AUS<br><span>Cricket ODI</span></div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section class="home-section">
+    <h2>Why Bookify?</h2>
+    <div class="cards">
+      <div class="card">⚡ Instant Booking</div>
+      <div class="card">🔒 Secure Payments</div>
+      <div class="card">🎟 Verified Tickets</div>
+      <div class="card">📱 Mobile Friendly</div>
+    </div>
+  </section>
+
+  <!-- STEPS -->
+  <section class="home-section">
+    <h2>Book in 3 Easy Steps</h2>
+    <div class="cards">
+      <div class="card">1️⃣ Choose Event</div>
+      <div class="card">2️⃣ Select Seats</div>
+      <div class="card">3️⃣ Pay & Enjoy</div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="home-section">
+    <h2>Ready to Book Your Next Experience?</h2>
+    <a href="login.html" class="home-btn">Book Now</a>
+  </section>
+
+</body>
+</html>
